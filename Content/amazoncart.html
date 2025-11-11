@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon</title>
+    <link rel="icon" href="../images/title-logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="mainpage.css">
+
+    <style>
+        body {
+            background-color: rgb(211, 212, 212);
+        }
+
+        .cartbody {
+            display: flex;
+        }
+
+        .main-left {
+            display: flex;
+            height: 250px;
+            width: 65%;
+            background-color: white;
+            padding: 20px;
+            margin: 15px;
+
+
+        }
+
+        .mainimg img {
+            height: 198px;
+            width: 345px;
+
+        }
+
+        .maintopc {
+            display: block;
+            margin: 5px;
+        }
+
+        .maintoday p {
+            color: rgb(4, 119, 44);
+            font-weight: bold;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+
+        #yellow {
+            background-color: #ffd814;
+            border: #fcd200 2px solid;
+            border-radius: 8px;
+            box-shadow: 0px 2px 5px 0 rgba(213.217, 217, .5);
+            height: 32px;
+            width: 190px;
+
+        }
+
+        #normal {
+            height: 32px;
+            width: 113px;
+            border-radius: 8px;
+        }
+
+        .mainright {
+            background-color: white;
+            height: 238px;
+            width: 30%;
+            margin: 15px;
+            padding: 10px;
+
+        }
+
+        .rightcontent {
+            display: flex;
+        }
+
+        .rightimg img {
+            height: 100px;
+            width: 100px;
+            margin-top: 10px;
+        }
+
+        .rightc {
+            padding: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #red {
+            font-size: 16px;
+            color: rgb(4, 150, 4);
+
+
+        }
+
+        #green:hover,
+        #red:hover {
+            font-size: 16px;
+            color: red;
+            border-bottom: 2px solid red;
+        }
+
+        #green {
+            font-size: 16px;
+            color: rgb(4, 150, 4);
+
+        }
+
+        .rightbutton button {
+            background-color: #ffd814;
+            border: #fcd200 2px solid;
+            border-radius: 8px;
+
+        }
+
+        .empty {
+            background-color: white;
+            height: 100px;
+            width: 65%;
+            margin: 15px;
+
+        }
+
+        .last {
+            width: 55%;
+            font-size: 12px;
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 15px;
+        }
+
+        @media (max-width: 1200px) {
+
+            .main-left,
+            .mainright {
+                width: 100%;
+                margin: 10px 0;
+            }
+
+            .mainimg img {
+                max-width: 100%;
+            }
+
+            .rightcontent {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .main-left {
+                padding: 10px;
+            }
+
+            .mainimg img {
+                max-width: 100%;
+            }
+
+            .rightcontent {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .main-left {
+                width: 100%;
+                margin: 10px 0;
+            }
+
+            .mainimg img {
+                max-width: 100%;
+            }
+
+            .rightcontent {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        @media (max-width: 576px) {
+
+            .main-left,
+            .mainright,
+            .empty,
+            .last {
+                width: 100%;
+                margin: 10px 0;
+            }
+
+            .mainimg img,
+            .rightimg img {
+                max-width: 100%;
+            }
+
+            .rightcontent {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        @media (max-width: 375px) {
+
+            .main-left,
+            .mainright,
+            .empty,
+            .last {
+                width: 100%;
+                margin: 10px 0;
+            }
+
+            .mainimg img,
+            .rightimg img {
+                max-width: 100%;
+            }
+
+            .rightcontent {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
+
+</head>
+
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <a href="mainpage.html">
+                    <img src="../Images/amazon_logo.png" height="50" width="113" alt="Amazon">
+                </a>
+            </div>
+            <div class="nav-address border">
+                <p class="top-adress">Deliver to</p>
+                <div class="address-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="bottom-address">Nepal</p>
+                </div>
+            </div>
+
+            <div class="nav-search ">
+                <select class="search-select">
+                    <option>All</option>
+                    <option>Boys' Fashion</option>
+                    <option>Boys' Fashion</option>
+                    <option>Computers</option>
+                    <option>Deals</option>
+                    <option>Digital Music</option>
+                    <option>Electronics</option>
+                    <option>Girls' Fashion</option>
+                    <option>Health & Household</option>
+                    <option>Home & Kitchen</option>
+                    <option>Industrial & Scientific</option>
+                    <option>Kindle Store</option>
+                    <option>Luggage</option>
+                    <option>Men's Fashion</option>
+                    <option>Deals in PCs</option>
+                    <option>Movies & TV</option>
+                    <option>Music, CDs & Vinyl</option>
+                    <option>Prime Video</option>
+                    <option>Pet Supplies</option>
+                    <option>Software </option>
+                    <option>Sports & Outdoors</option>
+                    <option>Tools & Home Improvements</option>
+                    <option>Toys & Games</option>
+                    <option>Video Games</option>
+                    <option>Women's Fashion</option>
+
+
+                </select>
+                <input placeholder="Search Amazon" class="search-input ">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="language border">
+                <div class="flag" id="flag-icon">
+                    <i class="fa-solid fa-flag-usa"></i>
+                </div>
+                <select class="language-opt">
+                    <option>EN</option>
+                    <option>NP</option>
+                </select>
+            </div>
+
+            <script src="style.js"></script>
+
+            <div class="nav-signin border ">
+                <p><span>Hello,Sign in</span></p>
+                <p class="nav-second">Account & List</p>
+            </div>
+
+            <div class="nav-signin border">
+                <a href="sign-inform.html" style="text-decoration: none; color: inherit;" target="_blank">
+                    <p><span>Returns</span></p>
+                    <p class="nav-second">& Orders</p>
+                </a>
+            </div>
+
+            <div class="cart border">
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p class="cart-name">Cart</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="all-menu border">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="options-panel border">
+                <p>Today's Deals</p>
+                </a>
+
+            </div>
+            <div class="div-opt border">
+                <p><a href="customerservice.html">Customer Service</a></p>
+
+            </div>
+            <div class="div-opt border">
+                <p><a href="registry.html">Registry</a></p>
+            </div>
+            <div class="div-opt border">
+                <p>Gift Cards</p>
+            </div>
+            <div class="div-opt border">
+                <p>Sell</p>
+            </div>
+        </div>
+    </header>
+
+    <div class="cartbody">
+
+        <div class="main-left">
+            <div class="mainimg">
+                <img src="../Images/cart1.png">
+            </div>
+            <div class="maincontent">
+                <div class="maintopc">
+                    <h1>Your Amazon Cart is empty</h1>
+                </div>
+                <div class="maintoday">
+                    <p>Shop today's deal</p>
+                </div>
+                <div class="mainbutton">
+                    <button id="yellow">Sign in to your account</button>
+                    <button id="normal">Sign up now</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="mainright">
+            <div class="rightcontent">
+                <h1 style="font-size: 25px;"><b>New International customers purchased</b></h1>
+            </div>
+            <div class="rightcontent">
+                <div class="rightimg">
+                    <img src="../Images/cart2.jpg">
+                </div>
+                <div class="rightc">
+                    <p id="red">The girl I like Forgot</p>
+                    <p id="green">>Koume Fujichika</p>
+                    <p>Paperback</p>
+                    <p style="color: red;">$12.99</p>
+                    <p>The title will be released...</p>
+                    <div class="rightbutton">
+                        <button>Pre-order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="empty">
+
+    </div>
+    <div class="last">
+
+        The price and availability of items at Amazon.com are subject to change. The Cart is a temporary place to store
+        a list of your items and reflects each item's most recent price. Shopping CartLearn more
+
+        Do you have a gift card or promotional code? We'll ask you to enter your claim code when it's time to pay
+
+    </div>
+    <div class="sfooter">
+        <div class="ftext">
+            <p>See personalized recommendation</p>
+        </div>
+        <div class="signinbutton">
+            <button><b>Sign in</b></button>
+        </div>
+        <div class="newcustomer">
+            <p>New Customer? <a href="sign-inform.html">Start here</a></p>
+        </div>
+    </div>
+
+
+
+    <footer>
+        <div class="backtop">
+            <span>Back to Top</span>
+        </div>
+        <div class="foot-panel2">
+            <ul>
+                <li>
+                <li>
+                    <p>Get to know us</p>
+                </li>
+                <li>Careers</li>
+                <li>Blog</li>
+                <li>About Amazon</li>
+                <li>Investor Relations</li>
+                <li>Amazon Devices</li>
+                <li>Amazon Science</li>
+            </ul>
+
+            <ul>
+                <li><b>Make Money with Us</b></li>
+                <li>Sell products on Amazon</li>
+                <li>Sell on Amazon Business</li>
+                <li>Sell apps on Amazon</li>
+                <li> Become an Affiliate</li>
+                <li> Advertise Your Products</li>
+                <li>Self-Publish with Us</li>
+                <li>Host an Amazon Hub</li>
+                <li>See More Make Money with Us
+                </li>
+            </ul>
+
+            <ul>
+                <p>
+                    <li><b>Amazon Payment Products</b></li>
+                </p>
+                <li>Amazon Business Card</li>
+                <li>Shop with Points</li>
+                <li>Reload Your Balance</li>
+                <li>Amazon Currency Converter</li>
+            </ul>
+
+
+            <ul>
+                <p>
+                    <li><b>Let Us Help You</b></li>
+                </p>
+                <li>Amazon and COVID-19</li>
+                <li>Your Account</li>
+                <li>Your Orders</li>
+                <li>Shipping Rates & Policies</li>
+                <li>Returns & Replacements</li>
+                <li>Manage Your Content and Devices</li>
+                <li>Amazon Assistant</li>
+                <li>Help</li>
+            </ul>
+
+        </div>
+        <div class="foot-panel3">
+            <div class="logofooter">
+
+            </div>
+        </div>
+
+
+        </div>
+    </footer>
+    <div class="copy">
+        <span>&copy; Designed By Aayush Neupane</span>
+    </div>
+
+
+    </section>
+    <script src="style.js"></script>

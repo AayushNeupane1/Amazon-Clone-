@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=">
+    <title>Amazon Sign In</title>
+    <link rel="icon" href="../images/title-logo.png">
+
+    <style>
+        * {
+            margin: 0px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .headform input {
+            width: 300px;
+            height: 30px;
+        }
+
+        .fcontainer {
+            height: 460px;
+            width: 360px;
+            display: block;
+            align-items: center;
+            padding: 10px;
+        }
+
+        .imgf img {
+            height: 90px;
+            width: 100px;
+            align-items: center;
+            margin-left: 110px;
+        }
+
+        form {
+            border: 2px solid rgb(198, 194, 194);
+            padding: 20px;
+        }
+
+        .sign {
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .headform {
+            margin-bottom: 5px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .headform input {
+            margin-bottom: 5px;
+        }
+
+        .fpass {
+            color: rgb(141, 141, 237);
+            margin-left: 100px;
+        }
+
+        .button button {
+            width: 294px;
+            padding: 1px 6px;
+            align-items: center;
+            margin-top: 10px;
+            height: 30px;
+            background-color: #ffd814;
+            border: #fcd200 2px solid;
+            border-radius: 8px;
+        }
+
+        .fcont {
+            font-size: 12px;
+            height: 36px;
+            width: 295px;
+            margin-top: 15px;
+            font-weight: 450;
+        }
+
+        .check {
+            font-size: 14px;
+            font-weight: 450;
+            margin-bottom: 30px;
+        }
+
+        .bottom {
+            font-size: 14px;
+            font-weight: 400;
+            margin: 15px 70px;
+        }
+
+        .botbut button {
+            width: 300px;
+            height: 30px;
+            font: 13px;
+            padding: 0px 10px 0px 11px;
+            color: #0f1111
+        }
+
+        .error {
+            color: red;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .success {
+            border-color: green;
+            color: green;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .error {
+            border-color: red;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="fcontainer">
+
+        <div class="imgf">
+            <a href="mainpage.html"><img src="../Images/mainlogo.jpg"></a>
+        </div>
+        <div class="fform">
+            <form id="form">
+                <div class="sign">
+                    Sign in
+                </div>
+                <div class="headform">
+                    <label for="email">Email</label><br>
+                    <input type="text" id="email"><br>
+                    <div class="error"></div>
+                </div>
+                <div class="headform">
+                    <label for="password">Password</label> <span class="fpass">Forgot your password?</span>
+                    <br>
+                    <input type="password" id="password">
+                    <div class="error"></div>
+                </div>
+                <div class="button">
+                    <button type="submit"> Sign in</button>
+                </div>
+
+                <div class="fcont">
+                    By continuing, you agree to Amazon's Conditions of Use and Privacy Notice.
+                </div>
+                <div class="check">
+                    <input type="checkbox" required> Keep me Signed in.
+                </div>
+
+                <div class="bottom">
+                    New to Amazon?
+                    <br>
+                </div>
+                <div class="botbut">
+                    <button type="button">Create your Amazon account</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>
+<script>const form = document.getElementById('form');
+    const email = document.getElementById('email');
+    const password = document.getElementById('password');
+
+    form.addEventListener('submit', e => {
+        e.preventDefault();
+        validateInputs();
+    });
+
+    const validateInputs = () => {
+        const emailValue = email.value.trim();
+        const passwordValue = password.value.trim();
+
+        if (emailValue === '') {
+            setError(email, 'Email is required');
+        } else if (!isValidEmail(emailValue)) {
+            setError(email, 'Provide a valid email address');
+        } else {
+            setSuccess(email);
+        }
+
+        if (passwordValue === '') {
+            setError(password, 'Password is required');
+        } else if (passwordValue.length < 8) {
+            setError(password, 'Password must be at least 8 characters');
+        } else {
+            setSuccess(password);
+        }
+    };
+
+    const setError = (element, message) => {
+        const inputControl = element.parentElement;
+        const errorDisplay = inputControl.querySelector('.error');
+
+        errorDisplay.innerText = message;
+        inputControl.classList.add('error');
+        inputControl.classList.remove('success');
+    };
+
+    const setSuccess = (element) => {
+        const inputControl = element.parentElement;
+        const errorDisplay = inputControl.querySelector('.error');
+
+        errorDisplay.innerText = '';
+        inputControl.classList.add('success');
+        inputControl.classList.remove('error');
+    };
+
+    const isValidEmail = (email) => {
+        const re = /^(([^<>()[\]\\.,;:\s@"]+(\.[^<>()[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+        return re.test(String(email).toLowerCase());
+
+    };
+
+
+
+</script>

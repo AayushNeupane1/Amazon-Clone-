@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change Language Settings</title>
+    <link rel="icon" href="../images/title-logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="mainpage.css">
+    <style>
+        .languagee {
+            display: block;
+            width: 60vw;
+            height: 50vh;
+        }
+
+        .heading {
+            height: 80px;
+            width: 550px;
+            color: #0F1111;
+            margin: 35px 0px 20px 35px;
+        }
+
+        span {
+            font-size: 14px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .radio-option {
+            width: 25%;
+            margin: 0px 0px 5px 35px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 14px;
+            padding: 10px;
+
+        }
+
+        label {
+            padding-bottom: 5px;
+        }
+
+        .currency {
+            height: auto;
+            margin: 0px 0px 20px 35px;
+        }
+
+        .currency-heading {
+            margin-bottom: 20px;
+        }
+
+        .currency-set {
+            margin-bottom: 20px;
+        }
+
+        .currency-select {
+            margin: 15px 0px 30px 0px;
+        }
+
+        .langbutton {
+            width: 13vw;
+            display: flex;
+            margin: 20px 0px 30px 35px;
+            justify-content: space-between;
+        }
+
+        .canbutton button {
+            background: rgb(235, 225, 225);
+            padding: 9px;
+            border: none;
+            border-radius: 3px;
+
+        }
+
+        .savechange button {
+            background: rgb(234, 169, 71);
+            padding: 9px;
+            border: none;
+            border-radius: 3px;
+        }
+
+        @media (max-width: 1200px) {
+            .languagee {
+                width: 80vw;
+            }
+
+            .radio-option {
+                width: 50%;
+            }
+
+            .langbutton {
+                width: 60vw;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .languagee {
+                width: 90vw;
+            }
+
+            .radio-option {
+                width: 60%;
+            }
+
+            .langbutton {
+                width: 70vw;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .languagee {
+                width: 95vw;
+            }
+
+            .radio-option {
+                width: 80%;
+            }
+
+            .langbutton {
+                width: 80vw;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .languagee {
+                width: 100vw;
+                height: auto;
+            }
+
+            .radio-option {
+                width: 90%;
+            }
+
+            .currency {
+                width: 100%;
+                margin: 0;
+            }
+
+            .currency-select {
+                width: 100%;
+            }
+
+            .langbutton {
+                width: 90%;
+            }
+
+            .canbutton button,
+            .savechange button {
+                width: 80%;
+            }
+        }
+
+        @media (max-width: 375px) {
+            .languagee {
+                width: 100%;
+            }
+
+            .radio-option {
+                width: 100%;
+            }
+
+            .currency {
+                width: 100%;
+            }
+
+            .langbutton {
+                width: 100%;
+            }
+
+            .canbutton button,
+            .savechange button {
+                width: 48%;
+            }
+        }
+        
+        
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <a href="mainpage.html">
+                    <img src="../Images/amazon_logo.png" height="50" width="113" alt="Amazon">
+                </a>
+            </div>
+            <div class="nav-address border">
+                <p class="top-adress">Deliver to</p>
+                <div class="address-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="bottom-address">Nepal</p>
+                </div>
+            </div>
+
+            <div class="nav-search ">
+                <select class="search-select">
+                    <option>All</option>
+                    <option>Boys' Fashion</option>
+                    <option>Boys' Fashion</option>
+                    <option>Computers</option>
+                    <option>Deals</option>
+                    <option>Digital Music</option>
+                    <option>Electronics</option>
+                    <option>Girls' Fashion</option>
+                    <option>Health & Household</option>
+                    <option>Home & Kitchen</option>
+                    <option>Industrial & Scientific</option>
+                    <option>Kindle Store</option>
+                    <option>Luggage</option>
+                    <option>Men's Fashion</option>
+                    <option>Deals in PCs</option>
+                    <option>Movies & TV</option>
+                    <option>Music, CDs & Vinyl</option>
+                    <option>Prime Video</option>
+                    <option>Pet Supplies</option>
+                    <option>Software </option>
+                    <option>Sports & Outdoors</option>
+                    <option>Tools & Home Improvements</option>
+                    <option>Toys & Games</option>
+                    <option>Video Games</option>
+                    <option>Women's Fashion</option>
+
+
+                </select>
+                <input placeholder="Search Amazon" class="search-input ">
+                <div class="search-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+
+            <div class="language border">
+                <div class="flag" id="flag-icon">
+                    <i class="fa-solid fa-flag-usa"></i>
+                </div>
+                <select class="language-opt">
+                    <option>EN</option>
+                    <option>NP</option>
+                </select>
+            </div>
+
+
+            <div class="nav-signin border ">
+                <p><span>Hello,Sign in</span></p>
+                <p class="nav-second">Account & List</p>
+            </div>
+
+            <div class="nav-signin border">
+                <a href="sign-inform.html" style="text-decoration: none; color: inherit;" target="_blank">
+                    <p><span>Returns</span></p>
+                    <p class="nav-second">& Orders</p>
+                </a>
+            </div>
+
+            <div class="cart border">
+                <div class="cart-icon">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <p class="cart-name"><a href="amazoncart.html">Cart</a></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel">
+            <div class="all-menu border">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="options-panel border">
+                <p>Today's Deals</p>
+                </a>
+
+            </div>
+            <div class="div-opt border">
+                <p><a href="customerservice.html" target="_blank">Customer Service</a></p>
+
+            </div>
+            <div class="div-opt border">
+                <p><a href="registry.html" target="_blank">Registry</a></p>
+
+            </div>
+            <div class="div-opt border">
+                <p>Gift Cards</p>
+            </div>
+            <div class="div-opt border">
+                <p>Sell</p>
+            </div>
+        </div>
+    </header>
+    <!-- Starting the language settings -->
+    <div class="languagee">
+        <div class="heading">
+            <h1>Language setting</h1>
+            <br>
+            <span>Select the language you prefer for browsing, shopping, and communications.</span>
+        </div>
+
+        <div class="radio-option">
+            <label>
+                <input type="radio" name="language" value="EN"> English - <b>EN</b>
+            </label>
+            <br>
+            <hr>
+            <br>
+            <label>
+                <input type="radio" name="language" value="ES"> español - <b>ES</b> - <i>Traducción</i>
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="language" value="AR"> العربية - <b>AR</b> - الترجمة
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="language" value="DE"> Deutsch - <b>DE</b> - Übersetzung
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="language" value="HE"> עברית - <b>HE</b> - תרגום
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="language" value="KO"> 한국어 - <b>KO</b> - 번역
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="language" value="PT"> português - <b>PT</b> - Tradução
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="language" value="ZH"> 中文 (简体) - <b>ZH</b> - 翻译
+            </label>
+            <br>
+            <label>
+                <input type="radio" name="language" value="Z"> 中文 (繁體) - <b>ZH</b> - 翻譯
+            </label>
+        </div>
+        <hr>
+    </div>
+
+    <div class="currency">
+        <div class="currency-heading">
+            <h1>Currency Settings</h1>
+        </div>
+        <div class="currency-set">
+            <p>Select the currency you want to shop with</p>
+        </div>
+
+        <div class="currency-select">
+
+            <select class="currency-select">
+                <option value="USD">$-USD-US Dollor</option>
+                <option value="CLD">CLP-Chilean Peso</option>
+                <option value="AWG">Aruban Florin</option>
+                <option value="AUD">Australian Dollar</option>
+                <option value="AZN">Azerbaijanian Manat</option>
+                <option value="BSD">Bahamian Dollar</option>
+                <option value="BBD">Barbadian Dollar</option>
+                <option value="BZD">Belize Dollar</option>
+                <option value="BMD">Bermudan Dollar</option>
+                <option value="BOB">Boliviano</option>
+                <option value="BRL">Brazilian Real</option>
+                <option value="BND">Brunei Dollar</option>
+                <option value="BGN">Bulgarian Lev</option>
+                <option value="CAD">Canadian Dollar</option>
+                <option value="KHR">Cambodian Riel</option>
+                <option value="KYD">Cayman Islands Dollar</option>
+                <option value="XPF">CFP Franc</option>
+                <option value="XOF">CFA Franc BCEAO</option>
+                <option value="XAF">CFA Franc BEAC</option>
+                <option value="CLP">Chilean Peso</option>
+                <option value="CNY">Chinese Yuan</option>
+                <option value="COP">Colombian Peso</option>
+                <option value="NIO">Cordoba Oro</option>
+                <option value="CRC">Costa Rica Colon</option>
+                <option value="CZK">Czech Koruna</option>
+                <option value="DKK">Danish Krone</option>
+                <option value="DOP">Dominican Republic Peso</option>
+                <option value="XCD">East Caribbean Dollar</option>
+                <option value="EGP">Egyptian Pound</option>
+                <option value="EUR">Euro</option>
+            </select>
+
+        </div>
+
+        <hr>
+
+    </div>
+    <div class="langbutton">
+        <div class="canbutton">
+            <button>Cancel</button>
+        </div>
+        <div class="savechange">
+            <button>Save Changes</button>
+        </div>
+
+    </div>
+    <div class="sfooter">
+        <div class="ftext">
+            <p>See personalized recommendation</p>
+        </div>
+        <div class="signinbutton">
+            <button><b>Sign in</b></button>
+        </div>
+        <div class="newcustomer">
+            <p>New Customer? <a href="sign-inform.html">Start here</a></p>
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="backtop">
+            <span>Back to Top</span>
+        </div>
+        <div class="foot-panel2">
+            <ul>
+                <li>
+                <li>
+                    <p>Get to know us</p>
+                </li>
+                <li>Careers</li>
+                <li>Blog</li>
+                <li>About Amazon</li>
+                <li>Investor Relations</li>
+                <li>Amazon Devices</li>
+                <li>Amazon Science</li>
+            </ul>
+
+            <ul>
+                <li><b>Make Money with Us</b></li>
+                <li>Sell products on Amazon</li>
+                <li>Sell on Amazon Business</li>
+                <li>Sell apps on Amazon</li>
+                <li> Become an Affiliate</li>
+                <li> Advertise Your Products</li>
+                <li>Self-Publish with Us</li>
+                <li>Host an Amazon Hub</li>
+                <li>See More Make Money with Us
+                </li>
+            </ul>
+
+            <ul>
+                <p>
+                    <li><b>Amazon Payment Products</b></li>
+                </p>
+                <li>Amazon Business Card</li>
+                <li>Shop with Points</li>
+                <li>Reload Your Balance</li>
+                <li>Amazon Currency Converter</li>
+            </ul>
+
+
+            <ul>
+                <p>
+                    <li><b>Let Us Help You</b></li>
+                </p>
+                <li>Amazon and COVID-19</li>
+                <li>Your Account</li>
+                <li>Your Orders</li>
+                <li>Shipping Rates & Policies</li>
+                <li>Returns & Replacements</li>
+                <li>Manage Your Content and Devices</li>
+                <li>Amazon Assistant</li>
+                <li>Help</li>
+            </ul>
+
+        </div>
+        <div class="foot-panel3">
+            <div class="logofooter">
+
+            </div>
+        </div>
+
+
+        </div>
+    </footer>
+    <div class="copy">
+        <span>&copy; Designed By Aayush Neupane</span>
+    </div>
+    <script src="style.js"></script>
+
+
+    </section>
+</body>
+
+</html>
